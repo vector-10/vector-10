@@ -4,7 +4,7 @@
 <p align="center">
   <a href="mailto:duzieblaise10@gmail.com">📫 duzieblaise10@gmail.com</a> |
   <a href="https://www.linkedin.com/in/chukwuduzie-blaise-46811026b/">LinkedIn</a> |
-  <a href="https://x.com/vector_ware/">Twitter</a>
+  <a href="https://x.com/vector_ware/">X</a>
 </p>
 
 ---
